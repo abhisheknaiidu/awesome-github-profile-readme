@@ -217,6 +217,7 @@
 - [Stefanie Grunwald](https://github.com/moertel/moertel)
 - [Abdul Khaliq](https://github.com/kha7iq/kha7iq)
 - [Bilivro](https://github.com/bilivro)
+- [Rajindu Amithirigala](https://github.com/Rajindu-Amithirigala/Rajindu-Amithirigala)
 
 #### GIFS 👻
 - [Pouya Saadeghi](https://github.com/saadeghi/saadeghi)
