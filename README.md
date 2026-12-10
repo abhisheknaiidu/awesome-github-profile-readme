@@ -83,7 +83,7 @@
 - [codeSTACKr](https://github.com/codestackr/codestackr)
 - [itgoyo](https://github.com/itgoyo/itgoyo)
 - [lifeparticle](https://github.com/lifeparticle/lifeparticle)
-- [Thales Sgarbi Salata](https://github.com/Taresu/Taresu)
+- [Taresu](https://github.com/Taresu/Taresu)
 
 #### Game Mode 🚀
 - [Tim Burgan](https://github.com/timburgan/timburgan)
