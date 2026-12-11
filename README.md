@@ -277,6 +277,7 @@
 - [Christian Petersen](https://github.com/fnky/fnky)
 
 ## Tools
+- [GitIntro](https://github.com/Akai771/GitIntro) - Free, open-source GitHub profile README generator with 10 templates, live preview in GitHub's light and dark themes, tech badges, stats cards and an AI prompt export. No sign-up ([Website](https://gitintro.dev))
 - [Git Bonsai](https://github.com/egorthinks/git-bonsai) - Grow a unique, deterministic pixel-art bonsai from your GitHub history - animated GIF for your README that keeps growing as you commit 🌳
 - [Todoist Stats in Readme](https://github.com/abhisheknaiidu/todoist-readme) - Daily Todoist Stats on your Profile Readme
 - [Visitor Badge](https://visitor-badge.glitch.me/#docs) - Count visitors for your README.md, Issues, PRs in GitHub
