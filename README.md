@@ -182,6 +182,7 @@
 - [Bruno Tacca](https://github.com/brunotacca/brunotacca)
 - [Matthew Taylor](https://github.com/Wrapperup/Wrapperup)
 - [Ali Hamza](https://github.com/alihamzaio/alihamzaio)
+- [Lyl101010](https://github.com/Lyl101010/Lyl101010)
 
 #### Typing.. Mode 🎰
 - [Mathieu Ledru](https://github.com/matyo91/matyo91)
