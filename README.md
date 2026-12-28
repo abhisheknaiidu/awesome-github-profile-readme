@@ -327,6 +327,7 @@
 - [Snake and Commits](https://github.com/dahan8473/snake-and-commits) - 🐍 Turn your contribution graph into a real, self-playing game of Snake. Pathfinding AI, self-collision avoidance, grows as it eats. Pure animated SVG, zero dependencies, drop-in Action.
 - [GitHub Profile Stats](https://github.com/rowkav09/GitHub-profile-stats) - Free, real-time GitHub stat cards, language charts, mini badges & activity sparklines for your README. No token, no setup - just paste one line. [Live demo](https://ghstats.dev)
 - [github-candles](https://github.com/starlash7/github-candles) - Render your GitHub contributions as a self-updating trading candlestick chart.
+- [Commit Coast](https://github.com/zichen0116/commit-coast) - Turn your contribution calendar into an animated seaside railway. Each week shapes the coast and each day lights a square below the tracks. ([Live preview](https://zichen0116.github.io/commit-coast/))
 - [Daily Badge](https://github.com/in-c0/daily-badge) - A new quirky "on this day" message on your profile every day, in your timezone. One URL, no fork needed.
 - [Dither Portrait](https://github.com/0xharkirat/dither-portrait) - Turn a photo into an animated dithered SVG for your profile README, with a browser playground to preview it
 - [GitHub Readme Zodiac](https://github.com/seuthootDev/github-readme-zodiac) - Zodiac-themed SVG profile cards and pinned Gists from your GitHub activity.
