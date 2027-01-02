@@ -277,6 +277,7 @@
 - [Christian Petersen](https://github.com/fnky/fnky)
 
 ## Tools
+- [Arc Reactor Core](https://github.com/021flow/arcreactor-core/blob/main/docs/activity.md) - Generate a daily SVG reactor from GitHub contributions, streaks and merged pull requests using GitHub Actions.
 - [Git Bonsai](https://github.com/egorthinks/git-bonsai) - Grow a unique, deterministic pixel-art bonsai from your GitHub history - animated GIF for your README that keeps growing as you commit 🌳
 - [Todoist Stats in Readme](https://github.com/abhisheknaiidu/todoist-readme) - Daily Todoist Stats on your Profile Readme
 - [Visitor Badge](https://visitor-badge.glitch.me/#docs) - Count visitors for your README.md, Issues, PRs in GitHub
